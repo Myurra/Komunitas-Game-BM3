@@ -1,0 +1,123 @@
+@import "tailwindcss";
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--primary);
+}
+body::-webkit-scrollbar {
+  display: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+
+:root {
+  --primary: #96b3ce;
+  --secondary: #4275a6;
+  --button: #6aa8e6;
+  --garis: #86bbed;
+  --textjudul: #1c1c1e ;
+  --textsubjudul:#333333 ;
+  --hiasasng: #ffff;
+}
+
+.text-judul {
+  color: var(--textjudul);
+}
+
+.text-subjudul {
+  color: var(--textsubjudul);
+}
+
+.bg-utama {
+  background-color: var(--primary);
+}
+
+.bg-seken {
+  background-color: var(--secondary);
+}
+
+.bg-birues {
+  background-color: var(--text1);
+}
+.bg-birues:hover {
+  background-color: #447FAD;
+}
+
+.text-utama {
+  color: var(--textjudul);
+}
+
+.text-seken {
+  color: var(--textsubjudul);
+}
+
+.bg-button {
+  background-color: var(--garis);
+}
+
+.bg-button:hover {
+  background-color: var(--button);
+}
+
+.bg-button2 {
+  background-color: var(--secondary);
+}
+
+.bg-button2:hover {
+  background-color: var(--button);
+}
+
+.text-button {
+  color: var(--text1);
+}
+
+.text-button:hover {
+  color: var(--text2);
+}
+
+.text-putih {
+  color: #ffffff;
+}
+
+.bg-garis {
+  background-color: var(--garis);
+}
+
+.bg-putih {
+  background-color: #ffffff;
+}
+
+/* gradiasi */
+.bg-gradiasi1 {
+  background: linear-gradient(to bottom, #96b3ce, #4275a6);
+}
+
+.bg-gradiasi2 {
+  background: linear-gradient(to top, #96b3ce, #4275a6);
+}
+
+/* lama */
+.bg-abus {
+  background-color: var(--abubg);
+}
+
+.text-primarys {
+  color: var(--text1);
+}
+
+.text-primarys:hover {
+    color: var(--text2) ;
+}
+
+.bg-hitam {
+ background-color: #1a1a2e ;
+}
+
